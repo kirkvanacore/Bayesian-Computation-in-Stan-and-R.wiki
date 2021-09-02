@@ -15,7 +15,7 @@ Motivations for MLM
 The central limit theorem: if the variances in a population are small, the distribution will be approximately normal. This will not hold if their major contributing variables that cause dis in the population (biological sex in the example above).
 
 
-# Chapter 3: Multilevel linear models: the basics
+# Chapter 12: Multilevel linear models: the basics
 
 Multilevel modeling functions in part as a weighted average, where the group/cluster mean and the overall mean are taken into account. The N  of the cluster determines the amount of weight the raw cluster average and the overall average will have on the predicted cluster mean.
 
@@ -28,7 +28,7 @@ relative variances between the groups over the total variance
 viewed as the correlation of outcome between group members
 σ^2α/(σ^2α + σ^2y)
 
-_One question that I have always wondered is when is okay and when it is not okay to calculate the interclass corelation. Generally it is done with the variance from the NULL model (no predictors only intercepts). But what about when individuals are nested within times? the ICC may be low because students' scores may be more associated with the time they took the test (say first grade vs second grade) than being a specific student. Is it better, in this case, to include time in the model before calculating the ICC?_
+_One question that I have always wondered is when is okay and when it is not okay to calculate the interclass correlation. Generally, it is done with the variance from the NULL model (no predictors only intercepts). But what about when individuals are nested within times? the ICC may be low because students' scores may be more associated with the time they took the test (say first grade vs second grade) than being a specific student. Is it better, in this case, to include time in the model before calculating the ICC?_
 
 > Reminder:
 > sigma σ is the standard deviation
@@ -40,7 +40,7 @@ bugs() is good when number of groups is small or the model is complex
 
 _Note to self: May need to go over the different ways of writing MLM equations again._
 
-##H elpful bits of code I didn't know about
+## Helpful bits of code I didn't know about
 
 *extract fixed effects*
 `fixef(model)`
