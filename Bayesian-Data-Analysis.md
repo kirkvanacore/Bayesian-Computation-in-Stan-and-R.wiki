@@ -6,9 +6,14 @@ by Mark Lai
 ## Why Use Baysean Sats?
 * Incorporate prior knowledge
 * Flexibility
+> * more fitting options that feq stats 
+> * 
 * Handles missing data well
 * ease of model comparisons
 * people are sick of p-hacking 
+
+### Why is it more flexibility ?
+* random 
 
 ## Probability
 **Classical** probability is equal among independent cases
