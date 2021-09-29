@@ -6,14 +6,12 @@ by Mark Lai
 ## Why Use Baysean Sats?
 * Incorporate prior knowledge
 * Flexibility
-> * more fitting options that feq stats 
-> * 
+  * more fitting options that feq stats 
+  * 
 * Handles missing data well
 * ease of model comparisons
 * people are sick of p-hacking 
 
-### Why is it more flexibility ?
-* random 
 
 ## Probability
 **Classical** probability is equal among independent cases
@@ -25,7 +23,7 @@ The problem with the Fequ approach is that some events never repeat (presidentia
 Incorporate your belief into the probability. But the belief must follow the rules of probability and be rational.
 
 ## Basics of probability
-* Probability has to be less that zero
+* Probability has to be less than zero
 * sum of all p() for possible events = 1
 * p() that one of two mutually exclusive events occur is the sum of the probabilities
 
@@ -42,8 +40,8 @@ The probability of an event given another event
 if the P(A|B) = P(A) then the vents are independent
 or P(AnB) = P(A)P(B)
 
-## Law of total Probability
-If P(A) is a marginal probability (it woun't happen without some B) then the P(A) is the sum of all of the P(AnB) (or probabilities of A and B)
+## Law of Total Probability
+If P(A) is a marginal probability (it won't happen without some B), then the P(A) is the sum of all of the P(AnB) (or probabilities of A and B)
 
 ### Bayes Theorem
 
@@ -72,28 +70,27 @@ _the frequentist approach is to leave off the prior_
 ## 1. Collect/observe data
 
 ## 2. Choose a model that fits the data and the question
-* **Assumption of Exchangability** sub populations don't have different probabilities
+* **Assumption of Exchangeability** subpopulations don't have different probabilities
 * **Probability Distribution** must match the data - discrete/bimodal, normal etc.
-* **Liklihood** calculate likelihood of pratamer(s) given data
+* **Likelihood** calculate the likelihood of parameters(s) given data
 
-_The article refers top a descrite distribution as bimodal, but I would have though of it as a Bernoulli distribution. Is there a reason for this?_
 
 ## 3. Specify Prior distributions 
-* pick a informed prior of the parameter(s) distribution(s)
+* pick an informed prior of the parameter(s) distribution(s)
 * Not just picking a value, selecting a probability distribution for that value
 
 ## 4. Calculate posterior distributions: 
-Use Bayes Rule to calculate the postier
+Use Bayes Rule to calculate the posterior
 
 ### Methods 
 
-**Grid Approximaition**
+**Grid Approximation**
 * Pick a number of values of parameters 
-* Evaulte the posterior for each parameter value
-* this provides the poster distribution
+* Evaluate the posterior for each parameter value
+* This provides the poster distribution
 
 **Conjecgate Priors**
-* the probability of the pameter give y is distrubution of the sums of the prior and observed numbers of success and falues
+* the probability of the parameter give y is the distribution of the sums of the prior and observed numbers of success and values
 
 >P(θ|y)∼ Beta(a+y,b+n−y)
 
@@ -102,45 +99,45 @@ b -> is the prior number of faluies
 y -> observed success  
 n-y -> observed falues
 
-_how does this work for a non binary distribution?_
+_how does this work for a nonbinary distribution?_
 
 Laplace Approximation with Maximum A Posteriori Estimation
-* find the maximum point in the posterior distribution, which is called the maximum a posteriori (MAP) estimate
-_what about the other components of the distribution? varaince?_
+* find the maximum point in the posterior distribution, called the maximum a posteriori (MAP) estimate
+_What about the other components of the distribution? variance?_
 
 **Markov Chain Monte Carlo (MCMC)**
-* draws samples form the posterior distribution 
-* these samples are correlated which requires drawing of more samples
+* draws samples from the posterior distribution 
+* these samples are correlated, which requires drawing of more samples
 _Is this the same as drawing samples from the data?_
 _is this similar to bootstrapping._
 
 ### Summarizing the Posterior distribution
 
-**Mean, Meadian, & Mode**
+**Mean, Median, & Mode**
 * Posterior Mean -> point generally used as the estimate
-* Posterior meaning -> Worth considering as it is more robust to outliers
-* Posetier Mode -> the maximum a posteriori (MAP), is the point with the highest posterior probability
+* Posterior meaning -> worth considering as it is more robust to outliers
+* Postier Mode -> the maximum a posteriori (MAP) is the point with the highest posterior probability
 
-**Uncertainty Estomates**
-* strandard deviation of the postieror distribution
-* mean absolute deviation from the median (MAD) of the posterior distribution (more robust when the distubition is skewed)
+**Uncertainty Estimates**
+* standard deviation of the posterior distribution
+* mean absolute deviation from the median (MAD) of the posterior distribution (more robust when the distribution is skewed)
 
 **Credible Intervals**
 * Similar to confidence intervals
-> 90% credible interval is the interval that has 90% probability of containing the true value of the parameter
+> 90% credible interval is the interval that has a 90% probability of containing the true value of the parameter
 
-(This is is different from CIs which show that 90% of the interval constructed with repeated sampling will contain the true parameter)
-* Credible intervales can be defined however you want to (50%, 80%, 1st and 51st %iles)
+(This is different from CIs, which show that 90% of the interval constructed with repeated sampling will contain the true parameter)
+* Credible intervals can be defined however you want to (50%, 80%, 1st, and 51st %iles)
 
-## 5. Postieror predictive check
+## 5. Posterior predictive check
 Does the model fit the distribution?
 
-**Posterior Predictive Distribution:** Weighted prediction of the parameter by the corresponding posterer prediction.
+**Posterior Predictive Distribution:** Weighted prediction of the parameter by the corresponding posterior prediction.
 
-The Posterior Predictive Distribution is used to check dagains the actual data or simulated samples of the data 
+The Posterior Predictive Distribution is used to check against the actual data or simulated samples of the data 
 _Like a residual?_
 
-## 6. Inteperate/visualize the results
-Mentioned as step six but not disccsed in this chapter. 
+## 6. Intemperate/visualize the results
+Mentioned as step six but not discussed in this chapter. 
 
 
